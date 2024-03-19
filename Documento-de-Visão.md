@@ -1,5 +1,5 @@
 # 1. Introdução
-##1.1 Proposito
+## 1.1 Proposito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
 ## 1.2 Texto do Escopo
 
